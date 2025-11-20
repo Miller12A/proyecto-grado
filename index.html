@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Presente Simple - Juegos Didácticos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Presente Simple — Juegos Didácticos</h1>
+    <p class="subtitle">Colegio Francisco Arízaga Luque — 8vo año</p>
+
+    
+  </header>
+
+  <main class="container">
+    <section class="panel" id="intro">
+      <h2>Introducción</h2>
+      <p>
+        Aprende el <strong>presente simple</strong> en inglés con actividades interactivas
+        enfocadas en hábitos y rutinas. Elige un juego y practica.
+      </p>
+      <div class="controls">
+        <button id="btn-quiz" class="btn">Juego: Quiz</button>
+        <button id="btn-match" class="btn">Juego: Emparejar</button>
+        <button id="btn-fill" class="btn">Juego: Completar</button>
+      </div>
+    </section>
+
+    <section class="panel hidden" id="game-area">
+      <div class="game-header">
+        <div id="progress-wrap">
+          <label for="progress">Progreso:</label>
+          <div id="progress" aria-hidden="true">
+            <div id="progress-bar"></div>
+            <span id="progress-text">0%</span>
+          </div>
+        </div>
+        <div class="game-actions">
+          <button id="save-progress" class="btn small">Guardar progreso</button>
+          <button id="reset-progress" class="btn small danger">Resetear</button>
+          <button id="view-result" class="btn small primary">Ver resultado final</button>
+        </div>
+      </div>
+
+      <!-- QUIZ -->
+      <article class="game hidden" id="quiz-game">
+        <h3>Quiz - Elige la respuesta correcta</h3>
+        <div id="quiz-container"></div>
+        <div class="game-footer">
+          <button id="next-quiz" class="btn">Siguiente</button>
+        </div>
+      </article>
+
+      <!-- MATCH (drag & drop) -->
+      <article class="game hidden" id="match-game">
+        <h3>Emparejar — Relaciona oraciones con la traducción</h3>
+        <div id="match-container" class="match-grid"></div>
+        <div class="game-footer">
+          <button id="check-match" class="btn">Comprobar emparejamientos</button>
+        </div>
+      </article>
+
+      <!-- FILL-IN -->
+      <article class="game hidden" id="fill-game">
+        <h3>Completar — Escribe la forma correcta</h3>
+        <div id="fill-container"></div>
+        <div class="game-footer">
+          <button id="check-fill" class="btn">Comprobar respuestas</button>
+        </div>
+      </article>
+    </section>
+
+    <section class="panel" id="result-panel">
+      <h2>Resultado</h2>
+      <p id="score-summary">Puntaje: 0 / 0</p>
+      <p id="level-summary">Nivel: -</p>
+    </section>
+
+    <canvas id="result-chart" width="200" height="200"></canvas>
+
+
+    <footer class="site-footer">
+      <small>Proyecto: Diseño de implementación de juegos en presente simple — 8vo año</small>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

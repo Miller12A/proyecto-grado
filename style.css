@@ -1,0 +1,93 @@
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  background: #f9fafb;
+  color: #1f2937;
+  text-align: center;
+}
+
+header {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  padding: 1.5rem;
+  border-radius: 0 0 1rem 1rem;
+}
+
+h1 { margin: 0; font-size: 2rem; }
+p { margin: 0.5rem 0 1rem; }
+
+#progress-container {
+  background: #e5e7eb;
+  border-radius: 10px;
+  height: 10px;
+  width: 80%;
+  margin: 1rem auto;
+}
+#progress-bar {
+  background: #10b981;
+  height: 100%;
+  width: 0%;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  margin: 0.5rem;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+button:hover { background: #1e40af; }
+button:active { transform: scale(0.96); }
+
+.hidden { display: none; }
+
+.option {
+  background: white;
+  padding: 0.8rem;
+  margin: 0.5rem auto;
+  border-radius: 0.5rem;
+  width: 80%;
+  max-width: 300px;
+  border: 2px solid #e5e7eb;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+.option:hover { background: #f1f5f9; }
+.option.correct { border-color: #10b981; box-shadow: 0 0 8px rgba(16,185,129,0.5); }
+.option.wrong { border-color: #ef4444; box-shadow: 0 0 8px rgba(239,68,68,0.5); }
+
+.match-pair, .fill-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0.5rem auto;
+  max-width: 300px;
+}
+.fill-row input {
+  width: 60%;
+  padding: 0.4rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 0.4rem;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+.fill-row input.correct { border-color: #10b981; box-shadow: 0 0 8px rgba(16,185,129,0.5); }
+.fill-row input.wrong { border-color: #ef4444; box-shadow: 0 0 8px rgba(239,68,68,0.5); }
+
+footer {
+  margin-top: 2rem;
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.option.disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  pointer-events: none;
+  transform: none;
+}
